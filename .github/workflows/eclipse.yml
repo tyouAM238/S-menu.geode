@@ -9,7 +9,7 @@ jobs:
     runs-on: macos-latest
     steps:
       - name: Get Eclipse source from git.eclipse.menu
-        run: git clone --depth 1 --branch auto-macro https://git.eclipse.menu/tyouAM238/EclipseMenu.git .
+        run: git clone --depth 1 --branch S-Menu https://git.eclipse.menu/tyouAM238/EclipseMenu.git .
 
       - name: Build the mod
         uses: geode-sdk/build-geode-mod@main
