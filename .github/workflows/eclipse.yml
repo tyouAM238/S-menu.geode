@@ -6,7 +6,7 @@ on:
 jobs:
   build:
     name: Build iOS
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     steps:
       - name: Get Eclipse source from git.eclipse.menu
         run: git clone --depth 1 --branch S-Menu https://git.eclipse.menu/tyouAM238/EclipseMenu.git .
