@@ -16,7 +16,8 @@ jobs:
         with:
           combine: true
           target: iOS
-          sdk: 6.0.0
+          sdk: 6.1.0
+          configure-args: -DCMAKE_OSX_ARCHITECTURES=arm64
 
   package:
     name: Package builds
